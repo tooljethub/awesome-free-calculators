@@ -6,6 +6,8 @@
 
 ToolJet Hub (tooljethub.com) — free calculators, not affiliated with the ToolJet low-code platform.
 
+The SEO & Content hub doubles as a set of free SEO marketing tools — keyword, readability, schema and UTM calculators sit alongside the finance, ads and health calculators below, so one list covers the everyday checks a site owner runs.
+
 ## Contents
 
 - [Paid Ads Tools](#paid-ads-tools) (14)
