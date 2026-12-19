@@ -1,10 +1,12 @@
-# Awesome Free Calculators — 200 Free Online Calculators by Category
+# Awesome Free Calculators — 200+ Free Online Calculators by Category
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-> A curated list of **200 free online calculators** in **12 categories** — ROAS calculator, profit margin calculator, EMI calculator, ROI calculator, Zakat calculator, BMI calculator and more. No sign-up, instant results, worked examples, live charts and clean PDF reports at [ToolJet Hub](https://tooljethub.com/).
+> A curated list of **200+ free online calculators** in **12 categories** — ROAS calculator, profit margin calculator, EMI calculator, ROI calculator, Zakat calculator, BMI calculator and more. No sign-up, instant results, worked examples, live charts and clean PDF reports at [ToolJet Hub](https://tooljethub.com/).
 
 ToolJet Hub (tooljethub.com) — free calculators, not affiliated with the ToolJet low-code platform.
+
+**Keywords:** awesome free calculators, awesome list calculators, free online calculators, 200+ free calculators, curated calculator list, calculator catalog, tested calculators with worked examples, no sign-up calculators. Researched curation tricks, keywords and agent team rules: [docs/awesome-32-tricks-agent-team-2026-12-20.md](docs/awesome-32-tricks-agent-team-2026-12-20.md).
 
 The SEO & Content hub doubles as a set of free SEO marketing tools — keyword, readability, schema and UTM calculators sit alongside the finance, ads and health calculators below, so one list covers the everyday checks a site owner runs.
 
@@ -278,7 +280,7 @@ Every calculator is free, runs in the browser and needs no sign-up. Money tools 
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). One calculator = one canonical URL, counts must reconcile (200 tools, 12 categories), no invented numbers.
+See [CONTRIBUTING.md](CONTRIBUTING.md). One calculator = one canonical URL, counts must reconcile (200+ tools, 12 categories), no invented numbers.
 
 ## License
 
@@ -314,4 +316,4 @@ Keywords people search for: free online calculators, ROAS calculator, profit mar
 
 If this saved you time, a ⭐ star helps other builders find it — earned only, never bought or faked. Issues and pull requests welcome.
 
-Live example: [ToolJet Hub — 200 free calculators](https://tooljethub.com)
+Live example: [ToolJet Hub — 200+ free calculators](https://tooljethub.com)
