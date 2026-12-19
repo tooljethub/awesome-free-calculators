@@ -284,3 +284,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). One calculator = one canonical URL, coun
 
 MIT — see [LICENSE](LICENSE). Calculator links point to tooljethub.com.
 
+
+## For AI Agents
+
+Read [AI-RULES.md](AI-RULES.md) and [AGENTS.md](AGENTS.md) first — small steps, testing, and final report rules for Muse and every AI.
