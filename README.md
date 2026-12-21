@@ -13,11 +13,11 @@ The SEO & Content hub doubles as a set of free SEO marketing tools — keyword, 
 ## Contents
 
 - [Paid Ads Tools](#paid-ads-tools) (14)
-- [E-Commerce Tools](#e-commerce-tools) (18)
+- [E-Commerce Tools](#e-commerce-tools) (19)
 - [SaaS & Startup Tools](#saas--startup-tools) (11)
 - [Business Finance Tools](#business-finance-tools) (30)
-- [SEO & Content Tools](#seo--content-tools) (15)
-- [Social & Email Tools](#social--email-tools) (17)
+- [SEO & Content Tools](#seo--content-tools) (18)
+- [Social & Email Tools](#social--email-tools) (18)
 - [Agency & Freelance Tools](#agency--freelance-tools) (12)
 - [Brand & Legal Tools](#brand--legal-tools) (13)
 - [Real Estate & Property Tools](#real-estate--property-tools) (16)
@@ -64,6 +64,7 @@ The SEO & Content hub doubles as a set of free SEO marketing tools — keyword, 
 - [Shopify Profit & Fee Calculator](https://tooljethub.com/ecommerce-tools/shopify-profit-fee-calculator/) — Free Shopify profit margin calculator to estimate per-sale gateway fees, compare monthly plans, calculate compare-at margins, and export PDF reports.
 - [SKU Profitability & Dead Stock Analyzer](https://tooljethub.com/ecommerce-tools/sku-profitability-analyzer/) — Calculate product profitability and dead stock free — enter stock, cost, price and sales to see profit per SKU and cash trapped. Try it free online now!
 - [Stripe Fee Calculator](https://tooljethub.com/ecommerce-tools/stripe-fee-calculator/) — Free Stripe fee calculator and Stripe fees calculator: 2.9% + $0.30 fee, payout and what to charge.
+- [COD RTO Break-Even Calculator](https://tooljethub.com/ecommerce-tools/cod-rto-break-even-calculator/) — Work out the break-even return-to-origin rate, expected profit per shipped COD order and the prepaid discount you can afford.
 - [Wholesale Price Calculator](https://tooljethub.com/ecommerce-tools/wholesale-price-calculator/) — Free wholesale price calculator and wholesale pricing calculator: landed cost, margin, markup and wholesale price.
 
 ## SaaS & Startup Tools
@@ -129,6 +130,9 @@ The SEO & Content hub doubles as a set of free SEO marketing tools — keyword, 
 - [SEO ROI Calculator — Calculate Your Organic Traffic Value](https://tooljethub.com/seo-content-tools/seo-roi-traffic-value-calculator/) — Free SEO ROI calculator and enterprise SEO ROI calculator — enter SEO costs, traffic and conversions to see organic traffic value, revenue and return.
 - [SERP Preview Tool](https://tooljethub.com/seo-content-tools/serp-preview-tool/) — Use this free SERP preview tool to preview your Google title and meta description on desktop and mobile, check pixel width and truncation, and fix it.
 - [UTM Builder — Campaign URL Builder & Tagger](https://tooljethub.com/seo-content-tools/utm-builder/) — Free UTM builder — build clean campaign URLs with utm_source, utm_medium and utm_campaign. Presets for Google Ads, Facebook and email, plus a URL checker.
+- [AI Answer Mention & Citation Tracker](https://tooljethub.com/seo-content-tools/ai-answer-mention-citation-tracker/) — Paste AI answers to measure brand mentions, citations, share of voice and average position per engine.
+- [AI Agent Builder](https://tooljethub.com/seo-content-tools/ai-agent-builder/) — Build a free AI agent with your own API key: provider and model choice, presets, browser-only file attach and live text/voice test.
+- [AI Crawler Policy Generator](https://tooljethub.com/seo-content-tools/ai-crawler-policy-generator/) — Generate a robots.txt AI crawler policy: allow search bots, block training bots, with conflict warnings.
 - [Word Counter](https://tooljethub.com/seo-content-tools/word-counter/) — Free word counter and online word counter: count words, characters, sentences, keyword density and reading time.
 
 ## Social & Email Tools
@@ -142,6 +146,7 @@ The SEO & Content hub doubles as a set of free SEO marketing tools — keyword, 
 - [Influencer Engagement Rate Calculator](https://tooljethub.com/social-email-tools/influencer-engagement-rate-calculator/) — Work out an influencer’s engagement rate by followers, reach and views — then check the follower tier, the benchmark and the cost per engagement.
 - [Influencer Pricing Calculator](https://tooljethub.com/social-email-tools/influencer-pricing-calculator/) — Free influencer pricing calculator and sponsored post calculator — work out a fair sponsored post price, CPM and cost per engagement.
 - [Instagram Money Calculator – Free Tool | ToolJet Hub](https://tooljethub.com/social-email-tools/instagram-money-calculator/) — Free Instagram money calculator and Instagram earnings calculator: estimate earnings by followers and engagement.
+- [Short-Form Safe Zone Checker](https://tooljethub.com/social-email-tools/short-form-safe-zone-checker/) — Check TikTok, Reels, Shorts and Facebook safe zones with draggable text and a 1080×1920 guide export.
 - [Social Media ROI Calculator – Free Tool | ToolJet Hub](https://tooljethub.com/social-email-tools/social-media-roi-calculator/) — Free social media ROI calculator and social media marketing ROI calculator: revenue, margin and all-in cost.
 - [Social Post Preview & Character Counter](https://tooljethub.com/social-email-tools/character-counter/) — Free character counter and social media character counter — count characters, words and reading time live with post previews.
 - [Stylish Font Generator](https://tooljethub.com/social-email-tools/stylish-font-generator/) — Use this free stylish font generator and fancy text generator for 84 copy-paste Unicode styles, gaming names, Instagram fonts and Urdu framed names.
