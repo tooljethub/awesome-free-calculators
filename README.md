@@ -25,6 +25,7 @@ The SEO & Content hub doubles as a set of free SEO marketing tools — keyword, 
 - [Health & Fitness Tools](#health--fitness-tools) (17)
 - [Math & Education Tools](#math--education-tools) (20)
 - [How to choose a calculator](#how-to-choose-a-calculator)
+- [Build your own calculator UI](#build-your-own-calculator-ui)
 - [Contributing](#contributing)
 
 
@@ -276,6 +277,32 @@ The SEO & Content hub doubles as a set of free SEO marketing tools — keyword, 
 3. Use the AI recommendations, copy report, CSV or print/PDF options when you need to share the result.
 
 Every calculator is free, runs in the browser and needs no sign-up. Money tools adapt to your country currency; daily-moving prices are entered by you, never hardcoded.
+
+## Build your own calculator UI
+
+For builders who want to make their own calculator page: a calculator needs
+no library at all — plain HTML/CSS/JS keeps it fast and embeddable. If you do
+add motion or components, pick one tool that matches your stack and check its
+licence boundary first:
+
+- [anime.js](https://github.com/juliangarnier/anime) — vanilla JS animation
+  (count-up results, small feedback motion); MIT, works without a build step.
+  Keep it optional and respect `prefers-reduced-motion` so results never
+  shift layout.
+- [Motion](https://github.com/motiondivision/motion) — animation for React
+  (also Vue/plain JS); core is MIT, the Motion+ add-on is paid. Choose this
+  *or* anime.js for a surface, not both.
+- [KokonutUI](https://github.com/kokonut-labs/kokonutui) — copy-paste React +
+  Tailwind + shadcn components; the free registry is MIT, Kokonut Pro is paid
+  and not MIT — do not copy Pro components.
+- [Bklit UI](https://github.com/bklit/bklit-ui) — animated React chart
+  components via the shadcn registry; chart components are MIT, Bklit Studio
+  is proprietary — do not copy Studio.
+
+React/Tailwind/shadcn options only fit a project already using that stack;
+they are not drop-ins for a plain HTML or WordPress page. Whatever you pick,
+the numbers must stay readable with animation off: static result first,
+motion second.
 
 ## Related repositories
 
