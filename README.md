@@ -1,5 +1,19 @@
 # Awesome Free Calculators — 200+ Free Online Calculators by Category
 
+> **One line:** A curated, categorised list of 200+ free online calculators with worked examples — no sign-up, instant results.
+
+## Quickstart
+
+No install needed: browse the categories below, or clone the list to reuse it:
+
+```bash
+git clone https://github.com/tooljethub/awesome-free-calculators.git
+```
+
+## Demo
+
+Try any calculator live at [tooljethub.com](https://tooljethub.com).
+
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 > A curated list of **200+ free online calculators** in **12 categories** — ROAS calculator, profit margin calculator, EMI calculator, ROI calculator, Zakat calculator, BMI calculator and more. No sign-up, instant results, worked examples, live charts and clean PDF reports at [ToolJet Hub](https://tooljethub.com/).
