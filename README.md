@@ -374,3 +374,12 @@ text. [llms.txt](llms.txt) gives AI crawlers a short map of this project, and
 [.coderabbit.yaml](.coderabbit.yaml) configures CodeRabbit pull-request review
 when the app is installed. The guides are plain Markdown, usable in
 Muse, Claude Code, Antigravity, Gemini CLI, Cursor, Codex, GitHub Copilot and Windsurf.
+
+## All guides
+
+- [Awesome-list curation tricks and agent team](docs/awesome-32-tricks-agent-team-2026-12-20.md)
+- [Agent power routing](docs/agent-power-routing.md)
+- [Compatibility and growth](docs/compatibility-and-growth.md)
+- [GSC long-tail regex strict rule](docs/gsc-long-tail-regex-strict-rule.md)
+- [GSC filters, competitor gap and easy-rank strict rule](docs/gsc-filters-competitor-gap-strict-rule.md)
+- [Publish checklist](docs/publish-checklist.md)
