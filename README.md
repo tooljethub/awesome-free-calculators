@@ -1,5 +1,13 @@
 # Awesome Free Calculators — 200+ Free Online Calculators by Category
 
+![Demo](assets/demo.svg)
+
+**Try it in 60 seconds:** Pick a category, open a tool, worked example is pre-filled
+
+**Who is this for:** anyone who wants a free, practical tool. **What you get:** ready files, worked examples and clear steps. **What it does NOT do:** it does not guarantee ranking, views or income.
+
+**FAQ:** Free? Yes. Sign-up? No. Licence? See LICENSE in this repo.
+
 > **One line:** A curated, categorised list of 200+ free online calculators with worked examples — no sign-up, instant results.
 
 ## Quickstart
